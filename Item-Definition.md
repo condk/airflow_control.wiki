@@ -36,3 +36,5 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
   * Aktivierung der Lüftung durch Knopfdruck > 1s
   * Belüftung bleibt für 30 min angeschaltet und schaltet sich danach automatisch wieder aus
   * Mode wechselt NICHT zurück in Automatik Mode und bleibt in Manuellem Mode 2
+
+
