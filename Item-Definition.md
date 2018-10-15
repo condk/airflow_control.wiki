@@ -25,7 +25,7 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
   * Belüftungsdauer pro Zyklus: 15 min
 
 ## Manueller Mode 
-(Auswahl durch Manueller Mode Taster und Anzeige durch LED)
+(Auswahl durch Manueller Mode Taster und Anzeige durch gelbe LED)
 
 * Manueller Mode 1: Temporäre manuelle Steuerung der Belüftung
   * Aktivierung der Lüftung durch Knopfdruck < 1s
