@@ -9,7 +9,7 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
 ## **# Betriebszustände:**
 
 ## Automatik Mode 
-(Auswahl durch Automatik Mode Taster und Anzeige durch LED)
+(Auswahl durch Automatik Mode Taster und Anzeige durch zwei blaue LED)
 
 * Automatik Mode 1: Automatische Regelung Temperatur und Luftfeuchtigkeit (optional CO2)
   * Zielwerte: Temperatur und Luftfeuchtigkeit im Raum soll innerhalb folgender Grenzen liegen:
@@ -29,11 +29,13 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
 
 * Manueller Mode 1: Temporäre manuelle Steuerung der Belüftung
   * Aktivierung der Lüftung durch Knopfdruck < 1s
+  * Anzeige durch dauerhaftes leuchten der gelben LED
   * Belüftung bleibt für 30 min angeschaltet und schaltet sich danach automatisch wieder aus 
   * Mode wechselt zurück in den letzten Automatik Mode
 
 * Manueller Mode 2: Dauerhafte manuelle Steuerung der Belüftung
   * Aktivierung der Lüftung durch Knopfdruck > 1s
+  * Anzeige durch dauerhaftes blinken der gelben LED
   * Belüftung bleibt für 30 min angeschaltet und schaltet sich danach automatisch wieder aus
   * Mode wechselt NICHT zurück in Automatik Mode und bleibt in Manuellem Mode 2
 
