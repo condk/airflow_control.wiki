@@ -8,8 +8,11 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
 
 **# Betriebszustände:**
 
-* Zustand 1: Automatische Regelung der Belüftung
+* Automatik: Automatische Regelung der Belüftung
+* * 
 
-* Zustand 2: Manuelle Steuerung der Belüftung
+* Manuell: Manuelle Steuerung der Belüftung
+
+
 
 
