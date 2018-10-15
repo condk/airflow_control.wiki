@@ -1,4 +1,4 @@
-**# Funktion:**
+## **# Funktion:**
 
 Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die Temperatur und Feuchtigkeit des Raumes überwachen und einen Rohr-Ventillator über eine Luftzufuhr und Luftabfuhr so ansteuern, dass die Temperatur und Feuchtigkeit in einem definierten Bereich gehalten wird. 
 
@@ -6,7 +6,7 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
 
 * Funktion 2: Umgebungsparameter überwachen und aufzeichnen (Temperatur, Luftfeuchtigkeit, (optional CO2 Gehalt))
 
-**# Betriebszustände:**
+## **# Betriebszustände:**
 
 ## Automatik Mode (Betätigung durch Automatik Mode Taster und Anzeige durch LED)
 
