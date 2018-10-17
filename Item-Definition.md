@@ -8,7 +8,7 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
 
 ## **# Betriebszustände:**
 ### Normalbetrieb:
-grüne Status LED leuchtet
+Status LED leuchtet grün
 
 ## Automatik Mode 
 Auswahl durch Automatik Mode Taster und Anzeige durch zwei blaue LED
@@ -42,4 +42,5 @@ Auswahl durch Manueller Mode Taster und Anzeige durch gelbe LED
   * Mode wechselt NICHT zurück in Automatik Mode und bleibt in Manuellem Mode 2
 
 ### Fehlerzustand:
-Status LED ist aus und rote Fehler LED blinkt
+Status LED ist aus 
+Fehler LED blinkt rot
