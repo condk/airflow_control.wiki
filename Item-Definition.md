@@ -7,7 +7,7 @@ Für einen Kellerraum soll eine Belüftungsanlage gebaut werden. Diese soll die 
 * Funktion 2: Umgebungsparameter überwachen und aufzeichnen (Temperatur, Luftfeuchtigkeit, (optional CO2 Gehalt))
 
 ## **# Betriebszustände:**
-# Normalbetrieb:
+### Normalbetrieb:
 grüne Status LED leuchtet
 
 ## Automatik Mode 
@@ -41,5 +41,5 @@ Auswahl durch Manueller Mode Taster und Anzeige durch gelbe LED
   * Belüftung bleibt für 30 min angeschaltet und schaltet sich danach automatisch wieder aus
   * Mode wechselt NICHT zurück in Automatik Mode und bleibt in Manuellem Mode 2
 
-# Fehlerzustand:
+### Fehlerzustand:
 Status LED ist aus und rote Fehler LED blinkt
