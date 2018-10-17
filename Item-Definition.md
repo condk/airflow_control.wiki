@@ -42,5 +42,5 @@ Auswahl durch Manueller Mode Taster und Anzeige durch gelbe LED
   * Mode wechselt NICHT zurück in Automatik Mode und bleibt in Manuellem Mode 2
 
 ### Fehlerzustand:
-Status LED ist aus 
+Status LED ist aus
 Fehler LED blinkt rot
